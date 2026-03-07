@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Mail, Phone, MapPin, Send, Github } from 'lucide-react'
-import emailjs from 'emailjs-com'
+import emailjs from '@emailjs/browser'
 import Section from '../components/Section'
 import Card from '../components/Card'
 
