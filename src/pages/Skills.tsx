@@ -13,7 +13,7 @@ const skillsData: Skill[] = [
   },
   {
     category: 'Backend',
-    skills: ['Node.js', 'Express.js', 'Nest.js', 'Java', 'REST APIs']
+    skills: ['Node.js', 'Express.js', 'Java', 'REST APIs']
   },
   {
     category: 'Databases & Tools',
